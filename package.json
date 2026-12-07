@@ -33,7 +33,7 @@
     "jest-circus": "^30.4.1",
     "markdown-toc": "^1.2.0",
     "nock": "^15.0.7",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "ts-jest": "^29.4.15",
     "typescript": "^6.0.3"
   },
