@@ -14,7 +14,7 @@ codespell = "2.4.3"
 optional = true
 
 [tool.poetry.group.pipx.dependencies]
-poetry = "2.5.2"
+poetry = "2.5.3"
 
 [build-system]
 requires = ["poetry-core"]
